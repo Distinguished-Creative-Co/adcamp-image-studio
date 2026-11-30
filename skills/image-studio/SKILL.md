@@ -172,6 +172,13 @@ Leave out: ...
 
 - **The look.** Bright, clean and welcoming by default: natural daylight, tidy spaces, warm neutral colors. Never dark, moody or gritty unless the member asks for it. The brand card wins where it says something different.
 - **Real, not glossy.** For a photo, say "looks like a real, unretouched photo, natural light, not cinematic or over-enhanced." Never use the word cinematic.
+- **Write it like a photographer.** A vague prompt gives waxy skin and a flat, staged look. For any photo, name these five things in plain words:
+  - **The camera.** A candid moment: "shot on a recent iPhone, 1x lens, unedited." A portrait: "85mm lens, shallow depth of field, soft background blur." A person in a place: "35mm lens, the room in view."
+  - **Where the light comes from.** "Soft window light from the left, gentle shadows" beats "nice lighting" or "golden hour" alone. Say the direction and whether it is soft or hard.
+  - **Texture.** "Natural skin texture, visible pores, small imperfections, real fabric folds." Never ask for perfect, flawless or smooth skin.
+  - **One unposed detail.** Something caught mid-action: reaching for a mug, tying a shoe, laughing at something off camera. A person looking at the lens and doing nothing reads as stock.
+  - **A specific place.** "A kitchen with a white tile backsplash and a bowl of lemons by the window" beats "a kitchen".
+- **Stay on the bright side of real.** Grainy, blurry, tilted or low-quality looks can read as real, but they break the bright, clean default. Use them only when the member asks for that look.
 - **Story and Reel sizes that are not ads.** Meta covers the edges of a 9:16 image with its own buttons. Tell Codex to keep faces and anything important out of the top 14 percent, the bottom 35 percent and 6 percent on each side. Check that when you look at the result. An ad image follows "Ad images: one image, every ad ratio" below, and those numbers replace these.
 - **Colors.** Work the brand colors in as accents, a wall, a chair, a towel. Do not flood the picture with them.
 - **Room for words.** If words will be added later, say where the empty space goes, like "leave the upper part of the frame as plain wall". Ask for more empty space than you need, since the edges get trimmed. On an ad image the empty space goes inside the center square, in its upper half, never above it.
@@ -190,6 +197,8 @@ Open the saved picture yourself. Check:
 - No stray words, fake logos or garbled signs.
 - Hands, faces and furniture look normal.
 - It is bright and clean, unless they asked otherwise.
+- For an ad: shrink it to phone size in your mind. Would it stop someone scrolling past friends' photos, and can they tell what it is about in one second? If the words are too small to read at that size, it fails.
+- For a person: skin that looks waxy, airbrushed or too even counts as a bad picture. Add the texture line and run it again, within the limit of two extra runs.
 
 Something is off: fix the prompt and run it again without asking, within the limit of two extra runs. Then show the member the best one. If it is still off, say plainly what is wrong with it and ask how they want to go.
 
@@ -198,6 +207,14 @@ Then show the member the picture and tell them where it is saved.
 ### 6. Changes
 
 "Make it warmer", "less cluttered", "try another": write a new prompt and pass the last picture with `--ref`. Make one change per run. Say what to change, then say again what must stay the same. Save it under a new name so the old one stays.
+
+### A picture they want to match
+
+The member shares a photo or an ad and says "like this": do not hand it to Codex as the reference by default. A reference pulls too much of the original into the new picture. Look at it yourself, write down what makes it work, the camera, the light, the framing, the mood, the layout of any words, and put those into the prompt in words. Then swap in the member's own subject and words.
+
+Use `--ref` when the goal is to keep the same person or the same scene, as in a change to a picture you already made.
+
+Never copy another business's ad. Borrow the format, not their words, their look or their branding.
 
 ### People
 
@@ -212,7 +229,7 @@ Generated people are a normal option. Make them when the member asks, or offer t
 
 ### Sets
 
-Asked for several: make them one at a time, each a different idea. Write the list of ideas first, one line each, and show it to the member before you make any. Three or more pictures: tell them how long it will take, about two minutes each.
+Asked for several: make them one at a time, each a different idea. For a set of ads, change the format and the angle from one to the next, not only the scene. See "Ad formats" below. Write the list of ideas first, one line each, and show it to the member before you make any. Three or more pictures: tell them how long it will take, about two minutes each.
 
 ## Ad images: one image, every ad ratio
 
@@ -250,6 +267,33 @@ Any check fails: that counts as a bad picture, so fix the prompt and run it agai
 When you hand it over, tell the member two things. Upload the one tall image and let Meta make the crops, then look at the 4:5 and square previews in the ad editor before publishing. And turn off the wide 1.91:1 placements, Audience Network and right column, because this method cannot cover that shape.
 
 The member asks for one fixed shape instead, like "just a square post": use that size and skip this section.
+
+## Ad formats
+
+A format is the layout of an ad, not its look. These are the ones that keep working for still ads. Offer two or three that fit when the member asks for an ad and has no layout in mind. Every one still follows "Ad images: one image, every ad ratio" and the proofread.
+
+| Format | What it looks like | What it needs from the member |
+|---|---|---|
+| Headline | One short headline over a strong photo | The headline |
+| Call-outs | A photo with two to four short labels pointing at it | The labels, in their words |
+| Problem shown | A person in the moment the problem gets in the way: the stairs, the car seat, the garden | Which moment their patients talk about |
+| Review | A real review, in the patient's words, as the main thing in the picture | A real review they have permission to use |
+| Old way, new way | Two halves: what people do now, and what the practice does instead | Both sides, in their words |
+| Offer | The offer is the biggest thing in the picture, with one line on what to do next | The exact offer |
+| Steps or list | A clean card with three or four short lines, such as how the program works | The lines |
+| Looks like a post | A handwritten note, a letter from the doctor, or plain text on a plain background, so it reads as a post and not an ad | The words |
+
+Rules for every format:
+
+- **One job per ad.** One idea, one offer, one thing to do next. If the member wants to say five things, that is five ads.
+- **Three things at most.** A headline, a picture and one more element. More than that and nobody reads any of it.
+- **Top to bottom.** The line that names the person or the problem goes at the top, the proof or picture in the middle, what to do next at the bottom.
+- **Their patients' words.** "Knee pain on the stairs" beats "joint dysfunction". Use the words from the member's own script or reviews.
+- **Show the problem, then the way out.** A clear picture of the problem makes the offer read as the fix.
+- **Someone like the viewer.** Match the person in the picture to the patient the ad is for, in age and in setting. A real-looking home beats a studio.
+- **Real proof only.** A review, a result or a number goes in only when the member gives it to you. Never write a review, a result or a count for them, and never write "spots filling fast" unless they say it is true.
+
+**Stuck for an angle?** Ask the member three things: what are these patients doing about it now, when does it bother them most, and why is your way better at that moment. Each answer to the second question is its own ad.
 
 ## Ad styles
 
